@@ -18,6 +18,13 @@ name: Rust GitHub Action test workflow
 
 on:
   push:
+    paths:
+      - "src/**"
+      - "Cargo.toml"
+      - "Cargo.lock"
+      - ".cargo/**"
+      - "rust-toolchain.toml"
+      - ".github/workflows/main.yaml"
   workflow_dispatch:
 
 permissions:
