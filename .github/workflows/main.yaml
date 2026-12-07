@@ -49,7 +49,7 @@ jobs:
 
       - name: Build the application image archive
         id: build_image
-        uses: john-cd/rust_github_action@90676192279197c6d8d5802d2531af644e117a25
+        uses: john-cd/rust_github_action@70741d82296965abb2807217058e4184d01081b6
         with:
           app-name: test_app
           output-file-name: test-app
