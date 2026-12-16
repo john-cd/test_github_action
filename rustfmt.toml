@@ -28,5 +28,5 @@ reorder_impl_items = true
 condense_wildcard_suffixes = true
 format_macro_matchers = true
 
-# Some settings above are nightly-only; rustfmt-toolchain.toml and Makefile.toml pin that formatter.
+# Some settings above are nightly-only; justfile and prek.toml pin that formatter.
 unstable_features = true
